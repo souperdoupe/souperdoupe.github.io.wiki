@@ -1,1 +1,3 @@
-Welcome to the souperdoupe.github.io wiki!
+It's the crunkblog.
+
+You love the crunkblog.
