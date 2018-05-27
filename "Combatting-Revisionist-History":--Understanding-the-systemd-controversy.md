@@ -7,7 +7,7 @@ As a historian, dasein's intent to reconstruct the facts is very clear from the 
 * There never was a true systemd debate; instead, an overwhelming number of non-programmers/non-developers lashed verbal arguments built on pre-existing biases, without ever analyzing the source code
 * The GR was not a mandate for systemd, and was nevertheless necessary
 * Debian is not like other distros because, as one of the top two mothership distros (next to Red Hat, systemd's developers), Debian is directly or indirectly utilized by major industries like NASA and Amazon
-* The cost for maintenance, training, debugging isn't worth it for IT professionals
+* The cost for maintenance, training, debugging isn't worth it for IT professionals who maintain critical infrastructures at, for example, NASA and Amazon
 * systemd, therefore, introduces more significant problems than the few trivial ones it solves, whereas much of the conversation is determined by casual users and hobbyists who claim it "just works" and see no reason to question it
 
 ## Combatting revisionist history
