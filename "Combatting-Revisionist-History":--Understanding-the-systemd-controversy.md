@@ -4,7 +4,7 @@ This transcript is from a [a post he wrote in 2015](http://forums.debian.net/vie
 
 As a historian, dasein's intent to reconstruct the facts is very clear from the beginning.  The main points are as follows:
 * Systemd is not [merely] an init system
-* There never was a systemd debate
+* There never was a true systemd debate; there were only verbal arguments built on pre-existing biases
 * The GR was not a mandate for systemd, and was nevertheless necessary
 * Debian is not like other distros because only it and RedHat (systemd's developers) are the two "mothership" distros, and Debian is directly or indirectly utilized by major industries like NASA and Amazon
 * The cost for maintenance, training, debugging isn't worth it for IT professionals
